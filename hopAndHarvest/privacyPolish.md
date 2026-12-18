@@ -6,11 +6,12 @@
 
 ## 한국어
 
-**시행일: 2026년 11월 30일** · 개인정보처리자 및 문의 담당: **Maybe My Studio 이성진** · [maybemyportfolio@gmail.com](mailto:maybemyportfolio@gmail.com)
+**시행일: 2026년 12월 19일** · 개인정보처리자 및 문의 담당: **Maybe My Studio 이성진** · [maybemyportfolio@gmail.com](mailto:maybemyportfolio@gmail.com)
 
 ### 게임에서 처리하는 정보
 
-- **기기 저장:** 스테이지 진행과 클리어 기록, 과일 재고·수확일, 코인, 캐릭터·아이템 보유 및 음향·언어·모션 설정을 게임 진행을 이어가고 설정을 유지하기 위해 앱 저장공간에 보관합니다. 광고 SDK와 앱 분석 기능은 사용하지 않으며, 앱은 이 기록을 운영자 서버로 전송하지 않습니다.
+- **기기 저장:** 스테이지 진행과 클리어 기록, 과일 재고·수확일, 코인, 캐릭터·아이템 보유 및 음향·언어·모션 설정을 게임 진행을 이어가고 설정을 유지하기 위해 앱 저장공간에 보관합니다. 앱은 이 기록을 운영자 서버로 전송하지 않습니다.
+- **광고가 포함된 버전**에서는 Google AdMob으로 전면 광고와 선택형 부활 광고를 제공합니다. Google 모바일 광고 SDK는 광고 제공, 분석, 부정행위 방지를 위해 IP 주소(대략적인 위치 추정 가능), 앱 실행·탭·동영상 시청 등 상호작용, 오류·성능 진단 정보, 광고 ID 등 기기 또는 계정 식별자를 수집하고 공유할 수 있습니다. Google UMP를 통해 필요한 동의를 요청하며 해당 지역에서는 설정의 광고 개인정보 설정에서 선택을 변경할 수 있습니다. [Google의 데이터 이용 안내](https://policies.google.com/technologies/partner-sites)
 - **Android 백업:** 기기 및 Google 계정 설정에 따라 Android가 앱 데이터를 백업·복원하거나 새 기기로 옮길 수 있습니다. 이는 게임의 클라우드 저장 기능과 별개입니다. [Android 백업 안내](https://developer.android.com/identity/data/autobackup) · [Google 개인정보처리방침](https://policies.google.com/privacy?hl=ko).
 - **이메일 문의:** 직접 보내주신 이메일 주소와 문의 내용은 답변 및 문제 해결에만 사용합니다. **Google Play 비공개 테스트**에 참여할 경우 운영자는 테스터 등록에 필요한 이메일 주소를 받아 Google Play의 테스트 명단에 등록하고 참여 권한을 관리할 수 있습니다. 이는 게임 내 수집과 별개이며 다른 목적으로 사용하지 않습니다. 비밀번호나 인증번호는 보내지 마세요.
 
@@ -28,9 +29,10 @@ Google 로그인을 사용한 경우 [앱 계정 및 관련 데이터 삭제 요
 
 ## English
 
-**Effective November 30, 2026** · Data controller and privacy contact: **Maybe My Studio, Sungjin Lee (이성진)** · [maybemyportfolio@gmail.com](mailto:maybemyportfolio@gmail.com)
+**Effective December 19, 2026** · Data controller and privacy contact: **Maybe My Studio, Sungjin Lee (이성진)** · [maybemyportfolio@gmail.com](mailto:maybemyportfolio@gmail.com)
 
-- **On-device saves:** The app stores stage progress and completion, fruit stock and harvest dates, coins, owned characters and items, and sound, language and motion settings on your device so you can resume play and keep your preferences. The app does not use an advertising SDK or in-app analytics, and the app does not send these records to the operator’s servers.
+- **On-device saves:** The app stores stage progress and completion, fruit stock and harvest dates, coins, owned characters and items, and sound, language and motion settings on your device so you can resume play and keep your preferences. The app does not send these records to the operator’s servers.
+- **Ad-supported versions** use Google AdMob for interstitial ads and optional rewarded revives. For advertising, analytics and fraud prevention, the Google Mobile Ads SDK may collect and share IP addresses (which can indicate approximate location), interactions such as launches, taps and video views, crash and performance diagnostics, and device or account identifiers such as the advertising ID. Google UMP requests consent when required. Where available, change your choices under Ad privacy in Settings. [How Google uses data](https://policies.google.com/technologies/partner-sites)
 - **Android backup:** Depending on device and Google account settings, Android may back up, restore, or transfer app data. This is separate from any game cloud save. See [Android backup](https://developer.android.com/identity/data/autobackup) and the [Google Privacy Policy](https://policies.google.com/privacy).
 - **Support and closed testing:** If you email us, we use your address and message to reply and resolve the issue. If you participate in a Google Play closed test, we may use your tester email in the Google Play test list to manage access. This is separate from collection in the app. Do not send passwords or verification codes.
 - **Retention and your rights:** You can clear local data in Android app storage settings and manage Android backup separately. Support records are deleted after the inquiry and any necessary dispute handling; tester emails are deleted when no longer needed for test access. Records required by law are kept separately for the required period. Access to support and tester information is limited to what is needed. To request access, correction, deletion, restriction, or withdrawal of consent, email us with the game name and request. Legal representatives may also exercise these rights.
@@ -42,9 +44,10 @@ If you used Google sign-in, you can [request deletion of your app account and re
 
 ## 简体中文
 
-**生效日期：2026 年 11 月 30 日** · 个人信息处理者及联系窗口：**Maybe My Studio，Sungjin Lee（이성진）** · [maybemyportfolio@gmail.com](mailto:maybemyportfolio@gmail.com)
+**生效日期：2026 年 12 月 19 日** · 个人信息处理者及联系窗口：**Maybe My Studio，Sungjin Lee（이성진）** · [maybemyportfolio@gmail.com](mailto:maybemyportfolio@gmail.com)
 
-- **本机存档：** 为了继续游戏并保留设置，应用在设备上保存关卡进度与通关记录、水果库存及采收日期、金币、已拥有的角色与道具，以及声音、语言和动画设置。应用不使用广告 SDK 或应用内分析功能，应用不会将这些记录发送至运营方服务器。
+- **本机存档：** 为了继续游戏并保留设置，应用在设备上保存关卡进度与通关记录、水果库存及采收日期、金币、已拥有的角色与道具，以及声音、语言和动画设置。应用不会将这些记录发送至运营方服务器。
+- **含广告的版本**通过 Google AdMob 提供插页广告和自选复活奖励广告。为投放广告、分析和防范欺诈，Google 移动广告 SDK 可能会收集和共享 IP 地址（可用于估算大致位置）、启动、点击和视频观看等互动信息、崩溃和性能诊断信息，以及广告 ID 等设备或帐号标识符。必要时会通过 Google UMP 征求同意。适用地区的用户可在设置中的广告隐私设置更改选择。[Google 如何使用数据](https://policies.google.com/technologies/partner-sites)
 - **系统备份：** 视设备和 Google 账号设置而定，Android 可能备份、恢复或迁移应用数据。这与游戏云存档不同。参见 [Android 备份说明](https://developer.android.com/identity/data/autobackup)和 [Google 隐私权政策](https://policies.google.com/privacy?hl=zh-CN)。
 - **咨询与封闭测试：** 我们使用您主动发送的邮箱地址和来信回复并解决问题。参加 Google Play 封闭测试时，可能将测试邮箱加入 Google Play 测试名单以管理访问权限，这与应用内收集无关。请勿发送密码或验证码。
 - **保留、删除与权利：** 可在 Android 应用存储设置中清除本机数据，系统备份需单独管理。咨询记录在答复及必要的争议处理结束后删除，测试邮箱在不再需要管理测试权限时删除。依法必须保留的记录在规定期限内单独保留。仅在工作需要时访问咨询和测试信息。查阅、更正、删除、限制处理或撤回同意，请发邮件注明游戏名称和请求。法定代理人也可代为行使这些权利。
@@ -56,9 +59,10 @@ If you used Google sign-in, you can [request deletion of your app account and re
 
 ## 日本語
 
-**施行日：2026年11月30日** · 個人情報取扱事業者・窓口：**Maybe My Studio、Sungjin Lee（이성진）** · [maybemyportfolio@gmail.com](mailto:maybemyportfolio@gmail.com)
+**施行日：2026年12月19日** · 個人情報取扱事業者・窓口：**Maybe My Studio、Sungjin Lee（이성진）** · [maybemyportfolio@gmail.com](mailto:maybemyportfolio@gmail.com)
 
-- **端末への保存：** 続きから遊び、設定を維持できるように、ステージ進行・クリア記録、果物の在庫と収穫日、コイン、所持キャラクター・アイテム、音声・言語・演出設定を端末に保存します。広告 SDK やアプリ内分析機能は使用せず、アプリからこれらの記録を運営者のサーバーに送信しません。
+- **端末への保存：** 続きから遊び、設定を維持できるように、ステージ進行・クリア記録、果物の在庫と収穫日、コイン、所持キャラクター・アイテム、音声・言語・演出設定を端末に保存します。アプリからこれらの記録を運営者のサーバーに送信しません。
+- **広告を含むバージョン**では、Google AdMob により全画面広告と任意の復活用リワード広告を配信します。Google モバイル広告 SDK は広告配信、分析、不正防止のため、IP アドレス（おおよその位置の推定に利用可能）、起動・タップ・動画視聴などの操作情報、クラッシュや性能の診断情報、広告 ID などの端末またはアカウント識別子を収集し、共有することがあります。必要に応じて Google UMP で同意を求めます。対象地域では設定の「広告のプライバシー」から選択を変更できます。[Google のデータ利用について](https://policies.google.com/technologies/partner-sites)
 - **Android のバックアップ：** 端末と Google アカウントの設定により、Android がアプリデータをバックアップ・復元したり、新しい端末へ移行したりする場合があります。ゲームのクラウドセーブとは別の機能です。[Android のバックアップ](https://developer.android.com/identity/data/autobackup)・[Google プライバシーポリシー](https://policies.google.com/privacy?hl=ja)。
 - **お問い合わせ・クローズドテスト：** お送りいただいたメールアドレスと内容は、回答と問題解決に使用します。Google Play クローズドテストに参加する場合は、アクセス管理のためにテスト用メールアドレスを Google Play のテスターリストに登録する場合があります。これはアプリ内での収集とは別です。パスワードや確認コードは送信しないでください。
 - **保管・削除・権利：** Android のアプリストレージ設定で端末データを消去できます。システムバックアップは別途管理してください。問い合わせ記録は回答と必要な紛争対応の終了後に、テスター情報はアクセス管理に不要となった時点で削除します。法令上必要な記録は所定の期間だけ別途保管します。問い合わせ・テスター情報へのアクセスは業務に必要な範囲に限定します。開示、訂正、削除、取扱いの停止、同意撤回は、ゲーム名とご希望をメールでお知らせください。法定代理人からも請求できます。
