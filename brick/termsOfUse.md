@@ -1,10 +1,10 @@
-# Shadow Marble 이용약관
+# Shadow Bounce 이용약관
 
 시행일 및 최종 수정일: 2026년 11월 5일
 
 ## 1. 목적과 운영자
 
-이 약관은 Maybe My Studio(개인 개발자 이성진, 이하 “운영자”)가 제공하는 Shadow Marble(이하 “앱”) 이용에 관한 조건과 운영자·이용자의 권리 및 의무를 정합니다.
+이 약관은 Maybe My Studio(개인 개발자 이성진, 이하 “운영자”)가 제공하는 Shadow Bounce(이하 “앱”) 이용에 관한 조건과 운영자·이용자의 권리 및 의무를 정합니다.
 
 문의: [maybemyportfolio@gmail.com](mailto:maybemyportfolio@gmail.com)
 
@@ -69,7 +69,7 @@
 
 ## 10. 개인정보
 
-개인정보 처리에 관한 내용은 [Shadow Marble 개인정보처리방침](https://github.com/born130431b/privacyTerm/blob/main/brick/privacyPolicy.md)을 따릅니다. 앱 이용 또는 이 약관에 대한 동의만으로 법령상 별도로 필요한 개인정보 동의를 대신하지 않습니다.
+개인정보 처리에 관한 내용은 [Shadow Bounce 개인정보처리방침](https://github.com/born130431b/privacyTerm/blob/main/brick/privacyPolicy.md)을 따릅니다. 앱 이용 또는 이 약관에 대한 동의만으로 법령상 별도로 필요한 개인정보 동의를 대신하지 않습니다.
 
 ## 11. 약관 변경
 
@@ -83,7 +83,7 @@
 
 ## English summary
 
-Shadow Marble is offered by Maybe My Studio (individual developer Seongjin Lee) in South Korea, Australia, New Zealand and Singapore. Users must be at least 14 and must obtain parental consent where applicable law requires it. The age declaration does not replace parental consent or separately required privacy consent. This is a summary of the Korean terms above.
+Shadow Bounce is offered by Maybe My Studio (individual developer Seongjin Lee) in South Korea, Australia, New Zealand and Singapore. Users must be at least 14 and must obtain parental consent where applicable law requires it. The age declaration does not replace parental consent or separately required privacy consent. This is a summary of the Korean terms above.
 
 The app is for personal, non-commercial use. Game progress and collection are stored locally and may be lost after app-data deletion, uninstallation or device changes. There is no developer-hosted account or cloud-save service. The app includes interstitial and optional rewarded ads, with no current in-app purchases or subscriptions. Rewards depend on the ad service confirming completion; ad availability is not guaranteed.
 

@@ -1,8 +1,8 @@
-# Shadow Marble 개인정보처리방침
+# Shadow Bounce 개인정보처리방침
 
 시행일 및 최종 수정일: 2026년 11월 5일
 
-Maybe My Studio(개인 개발자 이성진, 이하 “운영자”)는 Shadow Marble(이하 “앱”)에서 처리되는 정보와 이용자의 선택권을 다음과 같이 안내합니다.
+Maybe My Studio(개인 개발자 이성진, 이하 “운영자”)는 Shadow Bounce(이하 “앱”)에서 처리되는 정보와 이용자의 선택권을 다음과 같이 안내합니다.
 
 개인정보 보호 담당자(Privacy Officer / Data Protection Officer): 이성진
 
@@ -89,7 +89,7 @@ Android의 광고·개인정보 설정에서는 운영체제 버전에 따라 �
 
 ## English summary
 
-Shadow Marble is offered by Maybe My Studio (individual developer Seongjin Lee) in South Korea, Australia, New Zealand and Singapore for users aged 14 and older. This is a summary of the Korean policy above.
+Shadow Bounce is offered by Maybe My Studio (individual developer Seongjin Lee) in South Korea, Australia, New Zealand and Singapore for users aged 14 and older. This is a summary of the Korean policy above.
 
 Game progress, collection, settings and the age confirmation are stored on your device. There is no app account, developer-hosted game-save server, chat or in-app purchase. Google AdMob may collect IP addresses, approximate location, advertising identifiers, ad interactions and diagnostic information to provide and measure ads, improve services and prevent fraud. Ads may be requested before you choose to watch a rewarded ad. Google may process information in the United States and other countries; see [Google's Privacy Policy](https://policies.google.com/privacy?hl=en) and [Mobile Ads SDK disclosures](https://developers.google.com/admob/android/privacy/play-data-disclosure).
 
