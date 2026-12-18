@@ -6,11 +6,11 @@
 
 **개인정보 처리방침**
 
-**시행일 2026년 11월 21일** · 개인정보처리자 및 개인정보 보호 담당자 **Maybe My Studio 이성진** · [개인정보 문의](mailto:maybemyportfolio@gmail.com)
+**시행일 2026년 12월 18일** · 개인정보처리자 및 개인정보 보호 담당자 **Maybe My Studio 이성진** · [개인정보 문의](mailto:maybemyportfolio@gmail.com)
 
 ### 1. 게스트 플레이와 기기 저장
 
-Google 계정 없이 모든 라운드를 플레이할 수 있습니다. 라운드, 골드, 강화 상태는 한 판이 진행되는 동안 기기 메모리에서 처리됩니다. 새 게임을 시작하면 초기화되며, Google 로그인으로 백업하거나 다른 기기로 옮길 수 없습니다. 음소거 설정은 다음 실행에도 적용되도록 기기에 저장하며, 앱 데이터를 지우면 초기화됩니다.
+Google 로그인 없이 플레이할 수 있습니다. 저장 슬롯, 진행 상황, 다이아, 영구 스킬과 설정은 기기에 저장됩니다. 로그인해도 진행 상황은 서버에 동기화되지 않습니다. 앱 데이터를 지우면 기기에 저장된 진행 상황과 설정이 삭제됩니다.
 
 ### 2. Android에서 Google 로그인을 선택할 때
 
@@ -30,11 +30,13 @@ Google 계정 없이 모든 라운드를 플레이할 수 있습니다. 라운�
 | 보유기간 | Firebase는 기록한 IP 주소를 수 주간 보관합니다. 그 밖의 인증정보는 게임 계정 삭제를 시작할 때까지 보관하며, 삭제 개시 후 180일 이내에 운영 시스템과 백업에서 제거합니다. [Firebase 보유기간 안내](https://firebase.google.com/support/privacy) |
 | 거부 방법·영향 | Google 로그인을 선택하지 않고 게스트로 모든 라운드를 이용할 수 있습니다. 이미 로그인한 경우 **내 계정 → 로그아웃**으로 이 기기의 세션을 종료할 수 있습니다. 기존 계정 삭제 방법은 5항에 있습니다. |
 
-### 4. 도입 예정인 Unity LevelPlay 보상형 광고
+### 4. Google AdMob 광고
 
-현재 버전에는 보상형 광고가 없습니다. 향후 패배한 뒤 이용자가 광고를 보고 한 번 더 도전할 수 있는 기능을 제공할 예정입니다. 시청 여부는 이용자가 선택하며 광고를 건너뛰고 새 게임을 시작할 수 있습니다.
+Android 1.0.5부터 전투 결과 화면에서 진행할 때 전면 광고가 표시될 수 있습니다. 이어하기와 30분간 2배속 이용을 위한 보상형 광고는 선택 사항입니다. 광고 시청 선택은 맞춤 광고 동의와 별개입니다.
 
-광고 도입 후에는 Unity LevelPlay와 실제 광고를 제공하는 네트워크가 광고를 준비하거나 표시할 때 IP 주소 및 이를 통해 추정한 대략적인 지역, 사용 가능한 광고 식별자, 기기·앱 정보, 광고 요청·노출·클릭·시청 완료 여부를 처리할 수 있습니다. 목적은 광고 제공, 성과 측정, 부정 이용 방지 및 보상 확인입니다. 시청을 선택하기 전에도 광고를 미리 불러오는 과정에서 일부 정보가 전송될 수 있습니다. 맞춤 광고에 별도 동의가 필요한 지역에서는 먼저 동의를 받으며, 시청 선택은 맞춤 광고 동의와 별개입니다. 기기의 광고 개인정보 설정에서 광고 식별자 사용을 관리할 수 있습니다. 도입 전에 실제 광고 네트워크, 처리·이전 국가, 보유기간 및 거부 방법을 이 방침에 반영합니다. [Unity 게임 이용자 개인정보처리방침](https://unity.com/legal/game-player-and-app-user-privacy-policy)
+광고를 미리 불러올 때부터 Google 모바일 광고 SDK는 광고 제공, 분석 및 부정 이용 방지를 위해 IP 주소와 이를 바탕으로 추정한 대략적 위치, 앱 실행·탭·동영상 시청 등 상호작용, 비정상 종료 및 성능 진단 정보, 광고 ID·앱 세트 ID 등 기기 및 계정 식별자를 수집하고 공유할 수 있습니다. 게임은 보상 확인 신호를 받아 보상을 지급합니다. Google은 미국 등 서버가 위치한 국가에서 정보를 처리하며 정보 유형과 목적에 따라 보유 기간이 달라집니다. 해당 지역에서는 게임 설정의 개인정보처리방침 화면에서 AdMob 버튼으로 선택을 변경할 수 있습니다. 기기의 광고 설정에서도 광고 ID를 관리할 수 있습니다.
+
+[Google AdMob SDK](https://developers.google.com/admob/android/privacy/play-data-disclosure) · [Google Privacy](https://policies.google.com/privacy) · [Google Data Retention](https://policies.google.com/technologies/retention)
 
 <a name="계정-삭제"></a>
 
@@ -56,11 +58,11 @@ Google 계정 없이 모든 라운드를 플레이할 수 있습니다. 라운�
 
 **Privacy Policy**
 
-**Effective November 21, 2026** · Data controller and privacy contact: **Maybe My Studio, 이성진** · [Contact us](mailto:maybemyportfolio@gmail.com)
+**Effective December 18, 2026** · Data controller and privacy contact: **Maybe My Studio, 이성진** · [Contact us](mailto:maybemyportfolio@gmail.com)
 
 ### 1. Guest play and data on your device
 
-You can play every round without a Google account. During a match, your device keeps the round, gold and upgrades in memory. Starting a new match resets them. Google sign-in does not back them up or transfer them between devices. Your mute preference is saved on the device for your next session. Clearing the app’s data resets it.
+You can play as a guest. Save slots, progress, diamonds, permanent skills and preferences are saved locally. Signing in does not sync progress to a server. Clearing app data deletes local progress and settings.
 
 ### 2. Choosing Google sign-in on Android
 
@@ -80,11 +82,13 @@ The operator uses Google (Firebase Authentication) to provide the account featur
 | Retention | Firebase keeps logged IP addresses for a few weeks. It keeps other authentication data until deletion of the game account is initiated, then removes it from its live systems and backups within 180 days. [Firebase retention information](https://firebase.google.com/support/privacy) |
 | Your choice | Skip Google sign-in to play every round as a guest. If already signed in, choose **My Account → Sign out** to end the session on this device. Section 5 explains how to delete an existing account. |
 
-### 4. Planned Unity LevelPlay rewarded ads
+### 4. Google AdMob advertising
 
-The current version has no rewarded ads. We plan to offer a choice after a defeat: watch an ad for another chance or skip it and start a new game.
+Starting in Android 1.0.5, an interstitial may appear when you advance from battle results. Rewarded ads for continuing or unlocking 2× speed for 30 minutes are optional. Watching an ad is separate from consenting to personalized ads.
 
-Once this feature is available, Unity LevelPlay and the networks serving the ads may process your IP address and approximate location inferred from it, available advertising identifiers, device and app details, and ad requests, impressions, clicks and completion events. They use this information to deliver and measure ads, prevent fraud and confirm rewards. Some information may be sent when an ad is preloaded, before you choose whether to watch. Where separate consent is required for personalized ads, we will ask first. Choosing to watch an ad is a separate decision. You can manage your advertising identifier in your device’s ad privacy settings. Before enabling ads, we will update this policy with the networks used, countries of processing or transfer, retention periods and ways to opt out. [Unity’s Game Player and App User Privacy Policy](https://unity.com/legal/game-player-and-app-user-privacy-policy)
+Starting at ad preload, the Google Mobile Ads SDK may collect and share IP addresses and inferred approximate location, interactions such as launches, taps and video views, crash and performance diagnostics, and device or account identifiers such as advertising ID and app set ID for advertising, analytics and fraud prevention. The game uses reward confirmation to grant benefits. Google processes data in countries where it operates servers, including the US. Retention varies by data type and purpose. Where available, use AdMob in the in-game privacy notice under Settings to revisit choices. Device ad settings let you manage your advertising ID.
+
+[Google AdMob SDK](https://developers.google.com/admob/android/privacy/play-data-disclosure) · [Google Privacy](https://policies.google.com/privacy) · [Google Data Retention](https://policies.google.com/technologies/retention)
 
 <a name="delete-game-account"></a>
 
@@ -106,11 +110,11 @@ We will post changes and their effective date on this page and provide separate 
 
 **隐私政策**
 
-**生效日期：2026 年 11 月 21 日** · 个人信息处理者及隐私事务联系人：**Maybe My Studio，이성진** · [联系我们](mailto:maybemyportfolio@gmail.com)
+**生效日期：2026 年 12 月 18 日** · 个人信息处理者及隐私事务联系人：**Maybe My Studio，이성진** · [联系我们](mailto:maybemyportfolio@gmail.com)
 
 ### 1. 游客模式与设备上的数据
 
-无需 Google 账号即可游玩所有回合。每局的回合进度、金币和强化状态保存在设备内存中，开始新的一局后会重置。Google 登录不提供进度备份或跨设备转移功能。静音设置保存在本机，下次启动时仍然有效。清除应用数据即可重置该设置。
+无需登录即可游玩。存档、进度、钻石、永久技能和设置保存在设备上。登录不会将进度同步到服务器。清除应用数据会删除本地进度和设置。
 
 ### 2. 在 Android 上选择 Google 登录
 
@@ -130,11 +134,13 @@ We will post changes and their effective date on this page and provide separate 
 | 保存期限 | Firebase 将记录的 IP 地址保存数周。其他认证信息保存至游戏账号删除程序启动，随后在 180 天内从在线系统和备份中移除。[Firebase 保存期限说明](https://firebase.google.com/support/privacy) |
 | 您的选择 | 您可以跳过 Google 登录，以游客身份游玩所有回合。已登录时，可在**我的账号 → 退出登录**结束本设备的会话。删除已有账号的方法见第 5 节。 |
 
-### 4. 计划推出的 Unity LevelPlay 激励广告
+### 4. Google AdMob 广告
 
-当前版本尚未提供激励广告。我们计划在玩家落败后提供一次选择：观看广告获得再次挑战的机会，或跳过广告开始新的一局。
+自 Android 1.0.5 起，从战斗结果页继续时可能显示插屏广告。观看激励广告可续玩或解锁30分钟双倍速度，完全自愿，且与同意个性化广告分开。
 
-功能上线后，Unity LevelPlay 和实际投放广告的广告网络在准备或展示广告时，可能处理 IP 地址及据此推断的大致位置、可用的广告标识符、设备与应用信息，以及广告请求、展示、点击和观看完成情况。处理目的是投放广告、衡量效果、防范欺诈和确认奖励。预加载广告时，部分信息可能会在您选择是否观看之前发送。在个性化广告需要单独同意的地区，我们将事先征求同意。选择观看广告与同意个性化广告是两个独立的选择。您可以通过设备的广告隐私设置管理广告标识符。广告启用前，我们将更新本政策，列明实际使用的广告网络、处理或传输所涉及的国家、保存期限及拒绝方式。[Unity 游戏玩家与应用用户隐私政策](https://unity.com/legal/game-player-and-app-user-privacy-policy)
+从预加载起，Google 移动广告 SDK 可为广告、分析及防欺诈收集和共享 IP 地址及推断的大致位置、应用启动、点击和视频观看等互动、崩溃和性能诊断信息，以及广告 ID、应用集 ID 等设备及账号标识符。游戏根据奖励确认信号发放奖励。Google 在美国等服务器所在国家处理数据，保留期限取决于数据类型和用途。在适用地区，可通过游戏设置中隐私政策页面的 AdMob 按钮更改选择，也可在设备广告设置中管理广告 ID。
+
+[Google AdMob SDK](https://developers.google.com/admob/android/privacy/play-data-disclosure) · [Google Privacy](https://policies.google.com/privacy) · [Google Data Retention](https://policies.google.com/technologies/retention)
 
 <a name="删除游戏账号"></a>
 
@@ -156,11 +162,11 @@ We will post changes and their effective date on this page and provide separate 
 
 **プライバシーポリシー**
 
-**施行日　2026年11月21日** · 個人情報の取扱事業者・お問い合わせ担当者　**Maybe My Studio　이성진** · [お問い合わせ](mailto:maybemyportfolio@gmail.com)
+**施行日　2026年12月18日** · 個人情報の取扱事業者・お問い合わせ担当者　**Maybe My Studio　이성진** · [お問い合わせ](mailto:maybemyportfolio@gmail.com)
 
 ### 1. ゲストプレイと端末に保存される情報
 
-Google アカウントがなくても、すべてのラウンドをプレイできます。ラウンドの進行状況、ゴールド、強化の状態は、対戦中に端末のメモリで管理され、新しい対戦を始めるとリセットされます。Google ログインによる進行状況のバックアップや端末間の引き継ぎには対応していません。ミュート設定は次回の起動時にも適用されるよう端末に保存されます。アプリデータを消去すると設定はリセットされます。
+ログインせずにプレイできます。セーブデータ、進行状況、ダイヤ、恒久スキル、設定は端末に保存されます。ログインしても進行状況はサーバーと同期されません。アプリのデータを消去すると端末の進行状況と設定が削除されます。
 
 ### 2. Android で Google ログインを選んだとき
 
@@ -180,11 +186,13 @@ Google アカウントがなくても、すべてのラウンドをプレイで�
 | 保管期間 | Firebase は記録した IP アドレスを数週間保管します。その他の認証情報はゲームアカウントの削除手続きの開始まで保管し、その後180日以内に稼働中のシステムおよびバックアップから消去します。[Firebase の保管期間](https://firebase.google.com/support/privacy) |
 | 利用者の選択 | Google ログインを選ばず、ゲストとしてすべてのラウンドをプレイできます。ログイン済みの場合は、**マイアカウント → ログアウト**でこの端末のセッションを終了できます。アカウントの削除方法は第5項をご覧ください。 |
 
-### 4. 導入予定の Unity LevelPlay リワード広告
+### 4. Google AdMob 広告
 
-現在のバージョンではリワード広告を配信していません。今後、敗北後に、広告を視聴してもう一度挑戦するか、視聴せずに新しい対戦を始めるかを選べる機能を導入する予定です。
+Android 1.0.5以降、戦闘結果画面から進むときに全画面広告が表示される場合があります。続行または30分間の2倍速のためのリワード広告は任意です。広告視聴とパーソナライズ広告への同意は別です。
 
-導入後は、Unity LevelPlay と実際に広告を配信する広告ネットワークが、広告の準備・表示時に、IP アドレスとそこから推定されるおおよその地域、利用可能な広告識別子、端末・アプリ情報、広告のリクエスト・表示・クリック・視聴完了に関する情報を取り扱う場合があります。広告の配信、効果測定、不正防止、報酬の確認のために利用します。広告の事前読み込みに伴い、視聴を選ぶ前に一部の情報が送信される場合があります。パーソナライズ広告に個別の同意が必要な地域では、事前に同意を求めます。広告を視聴するかどうかは別に選択できます。広告識別子は端末の広告プライバシー設定で管理できます。広告の配信開始前に、実際の広告ネットワーク、取扱国・移転先の国、保管期間、拒否方法を本方針に掲載します。[Unity のゲームプレイヤーおよびアプリユーザー向けプライバシーポリシー](https://unity.com/legal/game-player-and-app-user-privacy-policy)
+事前読み込み時から、Google Mobile Ads SDK は広告、分析、不正防止のため、IPアドレスと推定のおおよその位置、起動・タップ・動画視聴などの操作、クラッシュや性能の診断情報、広告ID・アプリセットIDなどの端末およびアカウント識別子を収集・共有する場合があります。ゲームは報酬確認通知に基づき特典を付与します。Google は米国などサーバー所在国で情報を処理し、保持期間は種類や目的により異なります。対象地域ではゲーム設定のプライバシーポリシー画面の AdMob ボタンから選択を変更できます。端末の広告設定でも広告IDを管理できます。
+
+[Google AdMob SDK](https://developers.google.com/admob/android/privacy/play-data-disclosure) · [Google Privacy](https://policies.google.com/privacy) · [Google Data Retention](https://policies.google.com/technologies/retention)
 
 <a name="ゲームアカウントの削除"></a>
 
